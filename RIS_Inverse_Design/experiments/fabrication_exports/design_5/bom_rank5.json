@@ -1,0 +1,27 @@
+{
+  "project_name": "RIS_Reconfigurable_Metasurface_Array",
+  "array_dimensions": "16 x 16 unit cells",
+  "total_unit_cells": 256,
+  "substrate_specifications": {
+    "material": "Rogers F4B / Arlon AD265",
+    "relative_permittivity_er": 2.65,
+    "substrate_thickness_mm": 1.5,
+    "copper_cladding_thickness_um": 35
+  },
+  "components": [
+    {
+      "item": "PIN Diode",
+      "mpn": "MADP-000907-14020P",
+      "quantity": 4096,
+      "package": "0402 SMD / Beam-lead",
+      "description": "RF Switching PIN Diode for 4.0-20.0 GHz operating band"
+    },
+    {
+      "item": "RF Choke Inductor",
+      "mpn": "0402HP-47NXGLW",
+      "quantity": 4096,
+      "package": "0402 SMD",
+      "description": "DC Bias Network Decoupling Inductor 47 nH"
+    }
+  ]
+}

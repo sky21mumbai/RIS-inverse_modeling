@@ -1,0 +1,19 @@
+{
+  "datasets": [
+    {
+      "dataset_name": "Processed RIS Dataset",
+      "patterns_file": "data/processed/patterns.npy",
+      "responses_file": "data/processed/responses.npy",
+      "num_samples": 10000,
+      "pattern_shape": [10000, 32],
+      "response_shape": [10000, 402],
+      "frequency_range_ghz": [4.0, 20.0],
+      "frequency_points": 201
+    },
+    {
+      "dataset_name": "External Validation Set",
+      "path": "data/external_validation/",
+      "num_samples": 100
+    }
+  ]
+}

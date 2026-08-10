@@ -1,0 +1,6 @@
+{
+  "num_samples_evaluated": 50,
+  "expected_calibration_error_ece": 0.022280755458657264,
+  "mean_confidence_score": 0.9777192445413427,
+  "mean_true_cst_error": 0.0
+}

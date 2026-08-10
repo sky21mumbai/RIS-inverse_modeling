@@ -1,0 +1,30 @@
+[
+  {
+    "method": "Proposed System",
+    "mean_mse": 0.010569933093696212,
+    "ci_95_lower": 0.007019570920917128,
+    "ci_95_upper": 0.014475756042472008,
+    "p_value_vs_proposed": 1.0
+  },
+  {
+    "method": "Baseline 1 (Direct MLP)",
+    "mean_mse": 0.020260225502230847,
+    "ci_95_lower": 0.014951111237169242,
+    "ci_95_upper": 0.02502486313062642,
+    "p_value_vs_proposed": 1.862645149230957e-09
+  },
+  {
+    "method": "Baseline 2 (Conditional GAN)",
+    "mean_mse": 0.0022804440231993794,
+    "ci_95_lower": 0.001588398731594983,
+    "ci_95_upper": 0.003147111302508468,
+    "p_value_vs_proposed": 0.0005054883658885956
+  },
+  {
+    "method": "Baseline 3 (Genetic Algorithm)",
+    "mean_mse": 0.000343560774733002,
+    "ci_95_lower": 0.00028728543298105555,
+    "ci_95_upper": 0.0004052000209291388,
+    "p_value_vs_proposed": 4.6566128730773926e-08
+  }
+]

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RIS AI Inverse Design - Deep Generative Metasurface Platform</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    :root {
+      --bg-gradient: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%);
+      --glass-bg: rgba(255, 255, 255, 0.05);
+      --glass-border: rgba(255, 255, 255, 0.12);
+      --accent-color: #6366f1;
+      --accent-hover: #4f46e5;
+      --text-main: #f8fafc;
+      --text-sub: #94a3b8;
+      --pixel-on: #38bdf8;
+      --pixel-off: #1e293b;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg-gradient);
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      padding: 1.5rem 2rem;
+      border-bottom: 1px solid var(--glass-border);
+      background: rgba(15, 23, 42, 0.6);
+      backdrop-filter: blur(12px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 { font-size: 1.4rem; font-weight: 700; background: linear-gradient(to right, #38bdf8, #818cf8); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    header span { font-size: 0.85rem; color: var(--text-sub); }
+
+    main {
+      flex: 1;
+      max-width: 1400px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 2rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    @media (max-width: 1024px) { main { grid-template-columns: 1fr; } }
+
+    .card {
+      background: var(--glass-bg);
+      backdrop-filter: blur(16px);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+
+    .card h2 { font-size: 1.1rem; font-weight: 600; color: #cbd5e1; border-bottom: 1px solid var(--glass-border); padding-bottom: 0.75rem; }
+
+    .chart-container {
+      position: relative;
+      height: 320px;
+      width: 100%;
+    }
+
+    .controls-group {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    button {
+      background: var(--accent-color);
+      color: #fff;
+      border: none;
+      padding: 0.75rem 1.5rem;
+      border-radius: 8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    button:hover { background: var(--accent-hover); transform: translateY(-1px); }
+
+    .presets-group button {
+      background: rgba(255, 255, 255, 0.08);
+      font-size: 0.85rem;
+      padding: 0.4rem 0.8rem;
+    }
+
+    .grid-preview-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+    }
+
+    .ris-grid-wrapper {
+      background: rgba(0, 0, 0, 0.3);
+      padding: 1rem;
+      border-radius: 12px;
+      border: 1px solid var(--glass-border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .ris-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 24px);
+      grid-template-rows: repeat(8, 24px);
+      gap: 4px;
+      background: #090d16;
+      padding: 6px;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .pixel {
+      width: 24px;
+      height: 24px;
+      border-radius: 3px;
+      transition: background 0.2s;
+    }
+
+    .pixel.on { background: var(--pixel-on); box-shadow: 0 0 8px rgba(56, 189, 248, 0.5); }
+    .pixel.off { background: var(--pixel-off); }
+
+    .metrics-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.85rem;
+      margin-top: 1rem;
+    }
+
+    .metrics-table th, .metrics-table td {
+      padding: 0.6rem 0.8rem;
+      text-align: left;
+      border-bottom: 1px solid var(--glass-border);
+    }
+
+    .metrics-table th { color: var(--text-sub); }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>RIS AI Inverse Design Platform</h1>
+    <span>Deep Generative CVAE + Gumbel-Sinkhorn Model</span>
+  </header>
+
+  <main>
+    <!-- Left Column: Spectrum Input & Control -->
+    <div class="card">
+      <h2>Target Electromagnetic S11 Reflection Spectrum & Substrate Parameters</h2>
+      <div class="controls-group">
+        <label style="font-size: 0.85rem; color: var(--text-sub);">Substrate &epsilon;<sub>r</sub>:
+          <select id="substrateErSelect" style="background: rgba(255,255,255,0.1); color: #fff; border: 1px solid var(--glass-border); padding: 0.3rem; border-radius: 4px;">
+            <option value="2.2">Rogers RT/duroid 5880 (2.20)</option>
+            <option value="2.65" selected>Rogers F4B / AD265 (2.65)</option>
+            <option value="3.55">Rogers RO4003C (3.55)</option>
+            <option value="4.4">FR-4 Standard (4.40)</option>
+          </select>
+        </label>
+        <label style="font-size: 0.85rem; color: var(--text-sub);">Height h (mm):
+          <input type="number" id="substrateHeightInput" value="1.5" step="0.1" min="0.5" max="3.0" style="width: 60px; background: rgba(255,255,255,0.1); color: #fff; border: 1px solid var(--glass-border); padding: 0.3rem; border-radius: 4px;">
+        </label>
+        <label style="font-size: 0.85rem; color: var(--text-sub); display: flex; align-items: center; gap: 0.3rem;">
+          <input type="checkbox" id="fabConstraintsToggle" checked> Enforce Fab Constraints
+        </label>
+      </div>
+
+      <div class="controls-group presets-group">
+        <span>Presets:</span>
+        <button onclick="loadPreset('single_dip')">Single Dip (8.5 GHz)</button>
+        <button onclick="loadPreset('dual_dip')">Dual Dip (8.5 & 14.5 GHz)</button>
+        <button onclick="loadPreset('wide_band')">Wideband Dip</button>
+      </div>
+
+      <div class="chart-container">
+        <canvas id="spectrumChart"></canvas>
+      </div>
+
+      <div class="controls-group">
+        <button id="generateBtn" onclick="runInverseDesign()">🚀 Generate Binary RIS Topologies</button>
+        <span id="statusText" style="font-size: 0.85rem; color: #38bdf8;">Ready</span>
+      </div>
+    </div>
+
+    <!-- Right Column: Topologies & Results -->
+    <div class="card">
+      <h2>Generated Binary RIS Unit-Cell Topologies (8x4 Pixels)</h2>
+      <div class="grid-preview-container" id="gridsContainer">
+        <!-- Rendered RIS pixel grids will appear here -->
+      </div>
+
+      <h2 style="margin-top: 1rem;">Ranked Candidate Performance Summary</h2>
+      <table class="metrics-table">
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Predicted S11 MSE</th>
+            <th>Ones Count</th>
+            <th>Confidence</th>
+          </tr>
+        </thead>
+        <tbody id="metricsTableBody">
+          <tr><td colspan="4" style="color: var(--text-sub);">Run generation to view candidates...</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

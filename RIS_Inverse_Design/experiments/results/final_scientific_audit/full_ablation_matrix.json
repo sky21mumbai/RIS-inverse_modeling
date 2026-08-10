@@ -1,0 +1,62 @@
+[
+  {
+    "Ablation Component": "Full Model (System)",
+    "Top-1 S11 MSE": 0.0142011085137104,
+    "CST Validation MSE": 0.016709098252552696,
+    "Inference Latency (ms)": 189.06838099161783
+  },
+  {
+    "Ablation Component": "w/o CVAE",
+    "Top-1 S11 MSE": 0.0008968081456259824,
+    "CST Validation MSE": 0.0010468157939612865,
+    "Inference Latency (ms)": 0.0454107920328776
+  },
+  {
+    "Ablation Component": "w/o Diffusion",
+    "Top-1 S11 MSE": 0.0142011085137104,
+    "CST Validation MSE": 0.016709098252552696,
+    "Inference Latency (ms)": 173.8648255666097
+  },
+  {
+    "Ablation Component": "w/o Gumbel-Sinkhorn",
+    "Top-1 S11 MSE": 0.004253392136403514,
+    "CST Validation MSE": 0.004646288172019316,
+    "Inference Latency (ms)": 1.207907994588216
+  },
+  {
+    "Ablation Component": "w/o Physics Optimization",
+    "Top-1 S11 MSE": 0.01452437174351265,
+    "CST Validation MSE": 0.01663271589368378,
+    "Inference Latency (ms)": 8.314275741577148
+  },
+  {
+    "Ablation Component": "w/o Fabrication Constraints",
+    "Top-1 S11 MSE": 0.01452437174351265,
+    "CST Validation MSE": 0.01663271589368378,
+    "Inference Latency (ms)": 8.257571856180826
+  },
+  {
+    "Ablation Component": "w/o Sim2Real Calibration",
+    "Top-1 S11 MSE": 0.01452437174351265,
+    "CST Validation MSE": 0.01663271589368378,
+    "Inference Latency (ms)": 8.227396011352539
+  },
+  {
+    "Ablation Component": "w/o Active Learning",
+    "Top-1 S11 MSE": 0.0142011085137104,
+    "CST Validation MSE": 0.016709098252552696,
+    "Inference Latency (ms)": 169.10924116770425
+  },
+  {
+    "Ablation Component": "w/o Uncertainty",
+    "Top-1 S11 MSE": 0.0142011085137104,
+    "CST Validation MSE": 0.016709098252552696,
+    "Inference Latency (ms)": 174.03165499369302
+  },
+  {
+    "Ablation Component": "w/o PPO RL",
+    "Top-1 S11 MSE": 0.0142011085137104,
+    "CST Validation MSE": 0.016709098252552696,
+    "Inference Latency (ms)": 168.91913414001465
+  }
+]

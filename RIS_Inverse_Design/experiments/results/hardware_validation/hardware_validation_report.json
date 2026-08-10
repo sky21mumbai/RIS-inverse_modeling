@@ -1,0 +1,6 @@
+{
+  "target_rank": 1,
+  "ai_vs_cst_mse": 0.0013204591814428568,
+  "ai_vs_vna_measurement_mse": 0.001954307546839118,
+  "cst_vs_vna_measurement_mse": 0.0003851449000649154
+}

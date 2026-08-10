@@ -1,0 +1,30 @@
+[
+  {
+    "method": "Proposed System (CVAE + GS + Opt)",
+    "top1_mse": 0.0004985072300769389,
+    "diversity_hamming_bits": 11.469090909090909,
+    "runtime_ms": 4404.217958450317,
+    "cst_validation_mse": 0.0005025729769840837
+  },
+  {
+    "method": "Baseline 1 (Direct Inverse MLP)",
+    "top1_mse": 0.001694151433184743,
+    "diversity_hamming_bits": 0.0,
+    "runtime_ms": 141.67332649230957,
+    "cst_validation_mse": 0.002221449511125684
+  },
+  {
+    "method": "Baseline 2 (Conditional GAN)",
+    "top1_mse": 0.0004271335492376238,
+    "diversity_hamming_bits": 6.763434343434343,
+    "runtime_ms": 17.43912696838379,
+    "cst_validation_mse": 0.001134524936787784
+  },
+  {
+    "method": "Baseline 3 (Genetic Algorithm)",
+    "top1_mse": 0.00015884041204117239,
+    "diversity_hamming_bits": 8.5,
+    "runtime_ms": 120.62311172485352,
+    "cst_validation_mse": 0.0
+  }
+]

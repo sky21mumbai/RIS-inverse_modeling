@@ -1,0 +1,37 @@
+[
+  {
+    "comparison_pair": "AI vs Target S11",
+    "mse": 0.0008893742924556136,
+    "mae": 0.013710562139749527,
+    "resonance_dip_error_ghz": 0.03999999999999997,
+    "bandwidth_error_ghz": 0.04266666666666667
+  },
+  {
+    "comparison_pair": "CST vs Target S11",
+    "mse": 0.0,
+    "mae": 0.0,
+    "resonance_dip_error_ghz": 0.0,
+    "bandwidth_error_ghz": 0.0
+  },
+  {
+    "comparison_pair": "AI vs CST Simulation",
+    "mse": 0.0008893742924556136,
+    "mae": 0.013710562139749527,
+    "resonance_dip_error_ghz": 0.03999999999999997,
+    "bandwidth_error_ghz": 0.04266666666666667
+  },
+  {
+    "comparison_pair": "AI vs VNA Measurement",
+    "mse": 0.00122052279766649,
+    "mae": 0.022743117064237595,
+    "resonance_dip_error_ghz": 0.03999999999999997,
+    "bandwidth_error_ghz": 0.04266666666666667
+  },
+  {
+    "comparison_pair": "CST vs VNA Measurement",
+    "mse": 0.00040331369382329285,
+    "mae": 0.016009993851184845,
+    "resonance_dip_error_ghz": 0.0,
+    "bandwidth_error_ghz": 0.010666666666666666
+  }
+]

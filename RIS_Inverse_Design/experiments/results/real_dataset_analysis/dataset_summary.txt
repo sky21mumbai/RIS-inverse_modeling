@@ -1,0 +1,35 @@
+============================================================
+REAL RIS DATASET SUMMARY REPORT
+============================================================
+Filename            : dataset.csv
+File Location       : data/raw/csv_dataset/dataset.csv
+Total Rows          : 4,033,029
+Columns (6)       : P, L1, L2, Freq, S21(real), S21(imag)
+Missing Values      : 0
+Duplicate Rows      : 0
+Unique Structures   : 4,029
+
+------------------------------------------------------------
+DETECTED SCHEMA
+------------------------------------------------------------
+Frequency Column    : Freq
+Real S-Parameter    : S21(real)
+Imag S-Parameter    : S21(imag)
+Pattern Columns     : None
+Parameter Columns   : ['P', 'L1', 'L2']
+
+------------------------------------------------------------
+FREQUENCY SPECIFICATIONS
+------------------------------------------------------------
+Frequency Range     : 10.0 GHz - 14.0 GHz
+Points / Structure  : 1001
+Step Size           : 0.0040 GHz
+
+------------------------------------------------------------
+S-PARAMETER DISTRIBUTION
+------------------------------------------------------------
+Real S11 Range      : [-1.0122, 0.7151]
+Imag S11 Range      : [-1.0251, 0.9894]
+Magnitude Max |S11| : 1.1006
+Unphysical (> 1.0)  : 195426 samples
+============================================================

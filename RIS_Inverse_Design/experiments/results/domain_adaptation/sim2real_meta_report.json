@@ -1,0 +1,32 @@
+[
+  {
+    "num_vna_samples": 0,
+    "post_calibration_mse": 0.0007670449558645487,
+    "error_reduction_percentage": 0.0
+  },
+  {
+    "num_vna_samples": 1,
+    "post_calibration_mse": 0.0001499190548202023,
+    "error_reduction_percentage": 80.4549845906716
+  },
+  {
+    "num_vna_samples": 5,
+    "post_calibration_mse": 5.646212230203673e-05,
+    "error_reduction_percentage": 92.63900741796843
+  },
+  {
+    "num_vna_samples": 10,
+    "post_calibration_mse": 3.663274765131064e-05,
+    "error_reduction_percentage": 95.22417201609503
+  },
+  {
+    "num_vna_samples": 20,
+    "post_calibration_mse": 3.039324474229943e-05,
+    "error_reduction_percentage": 96.03761885011775
+  },
+  {
+    "num_vna_samples": 50,
+    "post_calibration_mse": 2.3107448214432225e-05,
+    "error_reduction_percentage": 96.98747145942868
+  }
+]

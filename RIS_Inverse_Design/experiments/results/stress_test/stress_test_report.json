@@ -1,0 +1,13 @@
+{
+  "num_targets_evaluated": 1000,
+  "success_rate_mse_lt_005_pct": 99.9,
+  "percentiles": {
+    "p50_median": 0.012362827081233263,
+    "p90": 0.03726502284407616,
+    "p95": 0.04164950642734765,
+    "p99": 0.046691492572426795
+  },
+  "mean_mse": 0.015863149371623878,
+  "max_worst_case_mse": 0.054493650794029236,
+  "mean_inference_latency_ms": 1.1732449531555176
+}

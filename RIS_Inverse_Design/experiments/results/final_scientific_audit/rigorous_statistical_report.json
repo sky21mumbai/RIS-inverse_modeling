@@ -1,0 +1,35 @@
+[
+  {
+    "comparison_baseline": "Direct Inverse MLP",
+    "proposed_mean_mse": 0.014201109134592115,
+    "baseline_mean_mse": 0.02544871756108478,
+    "cohens_d_effect_size": -1.2949655020198207,
+    "raw_wilcoxon_p_value": 1.30385160446167e-08,
+    "holm_bonferroni_adjusted_p_value": 2.60770320892334e-08,
+    "statistically_significant_alpha_005": true,
+    "difference_95_ci_lower": -0.014369360064398885,
+    "difference_95_ci_upper": -0.008495085496300212
+  },
+  {
+    "comparison_baseline": "Conditional GAN (cGAN)",
+    "proposed_mean_mse": 0.014201109134592115,
+    "baseline_mean_mse": 0.003111778983535866,
+    "cohens_d_effect_size": 1.090817495339453,
+    "raw_wilcoxon_p_value": 1.0609626770019531e-05,
+    "holm_bonferroni_adjusted_p_value": 1.0609626770019531e-05,
+    "statistically_significant_alpha_005": true,
+    "difference_95_ci_lower": 0.0076994604691086954,
+    "difference_95_ci_upper": 0.014771965189793262
+  },
+  {
+    "comparison_baseline": "Genetic Algorithm (GA)",
+    "proposed_mean_mse": 0.014201109134592115,
+    "baseline_mean_mse": 0.000404958646686282,
+    "cohens_d_effect_size": 1.24407072551335,
+    "raw_wilcoxon_p_value": 1.862645149230957e-09,
+    "holm_bonferroni_adjusted_p_value": 5.587935447692871e-09,
+    "statistically_significant_alpha_005": true,
+    "difference_95_ci_lower": 0.009825601217113823,
+    "difference_95_ci_upper": 0.01759487420530301
+  }
+]

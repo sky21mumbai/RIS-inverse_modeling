@@ -1,0 +1,6 @@
+{
+  "cpu_latency_ms_per_pattern": 0.011182069778442383,
+  "gpu_latency_ms_per_pattern": 0.377352237701416,
+  "jetson_orin_estimated_ms_per_pattern": 0.6792340278625488,
+  "gpu_device_name": "MPS"
+}

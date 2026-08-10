@@ -1,0 +1,9 @@
+{
+  "total_targets_evaluated": 1000,
+  "worst_1_pct_mean_mse": 0.04997829161584377,
+  "worst_5_pct_mean_mse": 0.04088251948356628,
+  "worst_10_pct_mean_mse": 0.037010298501700165,
+  "worst_10_pct_failure_categories": {
+    "Single Sharp Dip": 100
+  }
+}

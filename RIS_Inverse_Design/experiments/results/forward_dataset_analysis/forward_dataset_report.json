@@ -1,0 +1,24 @@
+{
+  "num_samples": 4029,
+  "split_distribution": {
+    "train_samples": 3223,
+    "val_samples": 402,
+    "test_samples": 404,
+    "train_ratio": 0.8,
+    "val_ratio": 0.1,
+    "test_ratio": 0.1
+  },
+  "topology_analysis": {
+    "total_patterns": 4029,
+    "unique_patterns": 4029,
+    "duplicate_patterns": 0,
+    "uniqueness_ratio": 1.0
+  },
+  "s11_variance_analysis": {
+    "overall_response_variance": 0.42924031615257263,
+    "mean_real_variance": 0.31935322284698486,
+    "mean_imag_variance": 0.30880269408226013,
+    "max_variance_freq_ghz": 4.0,
+    "max_variance_value": 0.8351881504058838
+  }
+}

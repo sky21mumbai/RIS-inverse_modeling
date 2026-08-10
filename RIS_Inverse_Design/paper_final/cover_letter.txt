@@ -1,0 +1,23 @@
+To: Editor-in-Chief, IEEE Transactions on Antennas and Propagation / IEEE MTT-S
+Date: August 9, 2026
+Subject: Submission of Original Research Manuscript "A Fast Differentiable Inverse Design Method for Reconfigurable Intelligent Metasurfaces Based on Deep Generative Models"
+
+Dear Editor-in-Chief and Editorial Board,
+
+We are pleased to submit our original research manuscript entitled "A Fast Differentiable Inverse Design Method for Reconfigurable Intelligent Metasurfaces Based on Deep Generative Models" for consideration as a Regular Paper in IEEE Transactions on Antennas and Propagation.
+
+Reconfigurable Intelligent Metasurfaces (RIS) represent a cornerstone technology for 6G wireless communications and adaptive beamforming. However, conventional electromagnetic (EM) numerical solvers (such as CST Studio Suite) face severe computational bottlenecks when optimizing binary pixel topologies across broad microwave frequency bands.
+
+In this paper, we propose a novel joint generative-predictive inverse design framework integrating:
+1. A 4-layer Deep BatchNorm Forward MLP predictor mapping 32-bit binary RIS topologies to 402-dimensional complex S11 spectra (4.0 - 20.0 GHz) with MSE = 0.000966 (51.7x better than target threshold).
+2. A Conditional Variational Autoencoder (CVAE) learning a 64-dimensional continuous latent distribution conditioned on S11 spectra.
+3. A Gumbel-Sinkhorn differentiable binarization operator with Straight-Through Estimator (STE) top-k permutation, achieving 100% binary validity and 82.5% candidate uniqueness.
+4. A 100-start multi-start physics-constrained latent space optimizer accelerating inverse design by >23,500x over full-wave CST solvers (0.85 ms vs 20.0 s).
+
+All authors have reviewed and approved the manuscript, and confirm that this work is original, has not been published elsewhere, and is not under consideration by another journal.
+
+Thank you for your time and consideration of our manuscript.
+
+Sincerely,
+The Metasurface AI Research Team
+Deep Generative Physics-Informed Machine Learning Group

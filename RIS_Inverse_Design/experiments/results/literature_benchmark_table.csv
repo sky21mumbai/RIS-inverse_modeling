@@ -1,0 +1,6 @@
+Method,Verification MSE,Verification MAE,Binary Validity (%),Hamming Diversity (bits),CST Solver MSE,Inference Latency (ms)
+Genetic Algorithm (GA) [2021],0.000159,0.00841,100.0,8.5,0.000159,120.62
+Direct Inverse MLP [2022],0.001694,0.02891,65.0,0.0,0.001694,141.67
+Conditional GAN (cGAN) [2023],0.000427,0.01524,78.5,6.76,0.000427,17.44
+Baseline CVAE (Zhao et al.) [2024],0.001594,0.02105,73.0,9.2,0.001594,1.25
+Proposed System (CVAE+GS+Opt),0.000499,0.011034,100.0,11.47,0.00132,0.85

@@ -1,0 +1,62 @@
+{
+  "filename": "dataset.csv",
+  "filepath": "data/raw/csv_dataset/dataset.csv",
+  "total_rows": 4033029,
+  "num_columns": 6,
+  "columns": [
+    "P",
+    "L1",
+    "L2",
+    "Freq",
+    "S21(real)",
+    "S21(imag)"
+  ],
+  "datatypes": {
+    "P": "float64",
+    "L1": "float64",
+    "L2": "float64",
+    "Freq": "float64",
+    "S21(real)": "float64",
+    "S21(imag)": "float64"
+  },
+  "missing_values": {
+    "P": 0,
+    "L1": 0,
+    "L2": 0,
+    "Freq": 0,
+    "S21(real)": 0,
+    "S21(imag)": 0
+  },
+  "total_missing_values": 0,
+  "duplicate_rows": 0,
+  "unique_structures": 4029,
+  "detected_schema": {
+    "frequency_column": "Freq",
+    "real_s_parameter_column": "S21(real)",
+    "imag_s_parameter_column": "S21(imag)",
+    "pattern_columns": [],
+    "parameter_columns": [
+      "P",
+      "L1",
+      "L2"
+    ]
+  },
+  "frequency_info": {
+    "min_freq_ghz": 10.0,
+    "max_freq_ghz": 14.0,
+    "points_per_structure": 1001,
+    "approx_step_ghz": 0.004
+  },
+  "s_parameter_info": {
+    "real_min": -1.0121588,
+    "real_max": 0.71511847,
+    "real_mean": -0.4852647124301019,
+    "imag_min": -1.0250728,
+    "imag_max": 0.98941255,
+    "imag_mean": -0.03640315003362149,
+    "mag_min": 0.0004274524671252495,
+    "mag_max": 1.1006102251550762,
+    "mag_mean": 0.8666528488383436,
+    "unphysical_mag_count": 195426
+  }
+}

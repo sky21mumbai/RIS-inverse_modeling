@@ -1,0 +1,56 @@
+{
+  "ablation_experiments": [
+    {
+      "configuration": "Full Proposed System",
+      "cvae": true,
+      "gumbel_sinkhorn": true,
+      "physics_optimization": true,
+      "num_candidates": 1000,
+      "top1_mse": 0.0004985072300769389,
+      "uniqueness_ratio": 0.2190909090909091
+    },
+    {
+      "configuration": "Ablation 1 (w/o CVAE)",
+      "cvae": false,
+      "gumbel_sinkhorn": false,
+      "physics_optimization": false,
+      "num_candidates": 1000,
+      "top1_mse": 0.00018469597853254527,
+      "uniqueness_ratio": 1.0
+    },
+    {
+      "configuration": "Ablation 2 (w/o Gumbel-Sinkhorn)",
+      "cvae": true,
+      "gumbel_sinkhorn": false,
+      "physics_optimization": false,
+      "num_candidates": 1000,
+      "top1_mse": 0.00024621441843919456,
+      "uniqueness_ratio": 0.564
+    },
+    {
+      "configuration": "Ablation 3 (w/o Physics Opt)",
+      "cvae": true,
+      "gumbel_sinkhorn": true,
+      "physics_optimization": false,
+      "num_candidates": 1000,
+      "top1_mse": 0.0004985072300769389,
+      "uniqueness_ratio": 0.221
+    }
+  ],
+  "candidate_scaling": {
+    "candidate_counts": [
+      10,
+      50,
+      100,
+      500,
+      1000
+    ],
+    "top1_mses": [
+      0.0034853729885071516,
+      0.0004985072300769389,
+      0.0004985072300769389,
+      0.0004985072300769389,
+      0.0004985072300769389
+    ]
+  }
+}

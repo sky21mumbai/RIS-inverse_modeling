@@ -1,0 +1,12 @@
+{
+  "cvae": {
+    "top1_mse": 0.0004985072300769389,
+    "diversity_hamming_bits": 11.469090909090909,
+    "sampling_time_ms": 66.15495681762695
+  },
+  "diffusion": {
+    "top1_mse": 0.0004381879116408527,
+    "diversity_hamming_bits": 16.00949494949495,
+    "sampling_time_ms": 103.24215888977051
+  }
+}

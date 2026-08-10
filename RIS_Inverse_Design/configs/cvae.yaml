@@ -1,0 +1,32 @@
+model:
+  name: "CVAE_GumbelSinkhorn"
+  pattern_dim: 32
+  s11_dim: 402
+  latent_dim: 64
+  encoder_hidden_dims: [512, 256, 128]
+  decoder_hidden_dims: [512, 512, 512]
+  decoder_output_dim: 1024
+  activation: "relu"
+
+gumbel_sinkhorn:
+  matrix_dim: 32
+  structural_vector_ones: 16
+  structural_vector_zeros: 16
+  sinkhorn_iterations: 20
+  temperature_start: 1.0
+  temperature_min: 0.1
+  temperature_decay: 0.995
+
+training:
+  batch_size: 128
+  epochs: 1000
+  learning_rate: 0.0001
+  weight_decay: 1e-5
+  kl_weight: 1.0
+  kl_anneal_epochs: 100
+  optimizer: "adam"
+
+checkpoint:
+  save_dir: "experiments/checkpoints/cvae"
+  save_frequency: 50
+  monitor: "val_loss"

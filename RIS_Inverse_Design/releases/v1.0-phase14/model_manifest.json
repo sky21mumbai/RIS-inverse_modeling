@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "model_name": "Forward Predictor (Model A / BatchNorm MLP)",
+      "checkpoint_path": "experiments/checkpoints/forward_model/best_forward_model.pt",
+      "architecture": "Linear(32,256)-ReLU-Linear(256,512)-ReLU-Linear(512,512)-ReLU-Linear(512,402)",
+      "test_mse": 0.000966,
+      "test_mae": 0.013970
+    },
+    {
+      "model_name": "Conditional Variational Autoencoder (CVAE)",
+      "checkpoint_path": "experiments/checkpoints/cvae/best_cvae.pt",
+      "architecture": "Encoder(32+402->128->64) + Decoder(64+402->128->32)",
+      "latent_dim": 64,
+      "reconstruction_mse": 0.001594
+    },
+    {
+      "model_name": "Conditional Diffusion Denoiser",
+      "checkpoint_path": "models/diffusion/denoiser.py",
+      "architecture": "1D Conditional Denoising ResNet (32+402+64 -> 32)",
+      "timesteps": 50
+    },
+    {
+      "model_name": "PPO Autonomous RL Agent",
+      "checkpoint_path": "autonomous_design/agent.py",
+      "architecture": "Actor-Critic Policy (402 -> 256 -> 128 -> 32)",
+      "max_reward": 0.7983
+    }
+  ]
+}

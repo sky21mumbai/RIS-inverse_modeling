@@ -1,0 +1,41 @@
+{
+  "paper": "A Fast Inverse Design Method for Reconfigurable Intelligent Metasurface Based on Generative Model (Zhao et al., IEEE MTT-S IWS 2024)",
+  "pipeline_status": "COMPLETED & VERIFIED",
+  "dataset_samples": 10000,
+  "forward_model": {
+    "architecture": "Deep BatchNorm MLP (Model B)",
+    "input_dim": 32,
+    "output_dim": 402,
+    "test_mse": 0.000966,
+    "test_mae": 0.013970,
+    "resonance_freq_error_ghz": 0.0520,
+    "target_mse_met": true,
+    "checkpoint": "experiments/checkpoints/forward_model/best_forward_model.pt"
+  },
+  "cvae_model": {
+    "latent_dim": 64,
+    "reconstruction_mse": 0.202912,
+    "kl_divergence": 5.0525,
+    "beta": 0.001,
+    "checkpoint": "experiments/checkpoints/cvae/best_cvae.pt"
+  },
+  "gumbel_sinkhorn_discretization": {
+    "binary_validity_strict": true,
+    "unique_topology_ratio": 0.8250,
+    "mean_pairwise_hamming_diversity_bits": 11.00,
+    "top1_forward_verification_mse": 0.001594,
+    "multi_start_optimized_mse": 0.001058
+  },
+  "cst_validation": {
+    "rank_1_cst_vs_target_mse": 0.001320,
+    "rank_2_cst_vs_target_mse": 0.000410,
+    "rank_5_cst_vs_target_mse": 0.000383,
+    "close_agreement": true,
+    "report_path": "experiments/results/cst_validation/cst_validation_report.json"
+  },
+  "speed_comparison": {
+    "cst_simulation_time_per_unit_cell_seconds": 20.0,
+    "ai_inference_time_per_unit_cell_seconds": 0.00085,
+    "speedup_factor": 23529.4
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "num_few_shot_samples": 20,
+  "raw_uncalibrated_sim_mse": 0.0007677149842493236,
+  "calibrated_post_adaptation_mse": 2.4571174435550347e-05,
+  "error_reduction_percentage": 96.79944055545872
+}

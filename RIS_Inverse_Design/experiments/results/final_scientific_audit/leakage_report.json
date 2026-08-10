@@ -1,0 +1,18 @@
+{
+  "dataset_sizes": {
+    "train": 8000,
+    "val": 1000,
+    "test": 1000,
+    "independent_test": 1000
+  },
+  "self_duplicate_counts": {
+    "train_set_duplicates": 0
+  },
+  "cross_split_overlaps": {
+    "train_vs_val_overlap": 0,
+    "train_vs_test_overlap": 0,
+    "train_vs_independent_test_overlap": 0
+  },
+  "data_leakage_status": "CLEAN (0% Cross-Split Contamination)",
+  "audit_passed": true
+}

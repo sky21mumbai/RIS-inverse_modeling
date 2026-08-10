@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+Method & Top-1 MSE & Top-5 MSE & Top-10 MSE & MAE & Resonance Error (GHz) & Binary Validity (%) & Uniqueness Ratio (%) & Hamming Diversity (bits) & Inference Latency (ms) & Total Wall-Clock Time (s) & CST Validation MSE \\
+\midrule
+Proposed System (CVAE+GS+Opt) & 0.014201 & 0.015565 & 0.016574 & 0.042994 & 0.426667 & 100.000000 & 52.066667 & 8.898586 & 193.902715 & 5.846366 & 0.016709 \\
+Conditional Diffusion Generator & 0.001116 & 0.002029 & 0.003133 & 0.014861 & 0.045333 & 100.000000 & 100.000000 & 16.063636 & 25.335900 & 0.786977 & 0.001589 \\
+PPO Autonomous RL Agent & 0.001200 & 0.002128 & 0.003480 & 0.015328 & 0.050667 & 100.000000 & 100.000000 & 16.023232 & 1.735234 & 0.077064 & 0.001754 \\
+Conditional GAN (cGAN) & 0.008339 & 0.013993 & 0.017268 & 0.030886 & 0.234667 & 100.000000 & 88.200000 & 6.790909 & 0.709693 & 0.043875 & 0.008710 \\
+Genetic Algorithm (GA) & 0.000405 & 0.000405 & 0.000405 & 0.010325 & 0.016000 & 100.000000 & 1.000000 & 0.000000 & 26.841092 & 0.829012 & 0.000721 \\
+Direct Inverse MLP & 0.020890 & 0.020890 & 0.020890 & 0.055919 & 0.637333 & 100.000000 & 0.433333 & 0.000000 & 0.623926 & 0.043316 & 0.020928 \\
+\bottomrule
+\end{tabular}

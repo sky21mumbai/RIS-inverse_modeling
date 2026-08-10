@@ -1,0 +1,5 @@
+configuration,cvae,gumbel_sinkhorn,physics_optimization,num_candidates,top1_mse,uniqueness_ratio
+Full Proposed System,True,True,True,1000,0.0004985072300769389,0.2190909090909091
+Ablation 1 (w/o CVAE),False,False,False,1000,0.00018469597853254527,1.0
+Ablation 2 (w/o Gumbel-Sinkhorn),True,False,False,1000,0.00024621441843919456,0.564
+Ablation 3 (w/o Physics Opt),True,True,False,1000,0.0004985072300769389,0.221

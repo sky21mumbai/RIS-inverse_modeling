@@ -1,0 +1,32 @@
+[
+  {
+    "num_physical_samples": 0,
+    "test_calibrated_mse": 0.000767073652241379,
+    "error_reduction_percentage": 0.0
+  },
+  {
+    "num_physical_samples": 5,
+    "test_calibrated_mse": 6.128980021458119e-05,
+    "error_reduction_percentage": 92.00991977295881
+  },
+  {
+    "num_physical_samples": 10,
+    "test_calibrated_mse": 3.860146171064116e-05,
+    "error_reduction_percentage": 94.9676981346122
+  },
+  {
+    "num_physical_samples": 20,
+    "test_calibrated_mse": 3.25461987813469e-05,
+    "error_reduction_percentage": 95.75709598599205
+  },
+  {
+    "num_physical_samples": 50,
+    "test_calibrated_mse": 2.884310197259765e-05,
+    "error_reduction_percentage": 96.23985234164692
+  },
+  {
+    "num_physical_samples": 100,
+    "test_calibrated_mse": 3.135245060548186e-05,
+    "error_reduction_percentage": 95.91271965685819
+  }
+]

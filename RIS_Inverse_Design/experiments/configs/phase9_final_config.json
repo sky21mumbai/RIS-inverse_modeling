@@ -1,0 +1,29 @@
+{
+  "experiment_name": "phase9_final",
+  "timestamp": "2026-08-09 01:46:09",
+  "random_seed": 42,
+  "system_info": {
+    "os_platform": "macOS-26.5.2-arm64-arm-64bit-Mach-O",
+    "python_version": "3.13.2",
+    "pytorch_version": "2.13.0",
+    "compute_device": "mps",
+    "cuda_available": false,
+    "mps_available": true,
+    "cpu_count_logical": 8,
+    "cpu_count_physical": 8,
+    "total_ram_gb": 8.0
+  },
+  "dataset_info": {
+    "patterns_file": "data/processed/patterns.npy",
+    "responses_file": "data/processed/responses.npy",
+    "exists": true,
+    "patterns_shape": [
+      10000,
+      32
+    ],
+    "responses_shape": [
+      10000,
+      402
+    ]
+  }
+}

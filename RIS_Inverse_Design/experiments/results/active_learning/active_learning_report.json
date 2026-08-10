@@ -1,0 +1,20 @@
+{
+  "iterations": 3,
+  "query_budget_per_iter": 20,
+  "sample_counts": [
+    220,
+    240,
+    260
+  ],
+  "active_learning_losses": [
+    0.13520072400569916,
+    0.01906837522983551,
+    0.010845947079360485
+  ],
+  "random_sampling_losses": [
+    0.13516995310783386,
+    0.019176218658685684,
+    0.011278446763753891
+  ],
+  "accuracy_improvement_pct": 3.8347450979096855
+}

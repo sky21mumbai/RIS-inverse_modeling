@@ -1,0 +1,47 @@
+{
+  "8x8": {
+    "grid_dimensions": [
+      8,
+      8
+    ],
+    "total_elements": 64,
+    "generation_latency_ms": 0.01733399767545052,
+    "memory_consumption_kb": 0.0625
+  },
+  "16x16": {
+    "grid_dimensions": [
+      16,
+      16
+    ],
+    "total_elements": 256,
+    "generation_latency_ms": 0.0072920011007227,
+    "memory_consumption_kb": 0.25
+  },
+  "32x32": {
+    "grid_dimensions": [
+      32,
+      32
+    ],
+    "total_elements": 1024,
+    "generation_latency_ms": 0.005125002644490451,
+    "memory_consumption_kb": 1.0
+  },
+  "64x64": {
+    "grid_dimensions": [
+      64,
+      64
+    ],
+    "total_elements": 4096,
+    "generation_latency_ms": 0.005165999027667567,
+    "memory_consumption_kb": 4.0
+  },
+  "128x128": {
+    "grid_dimensions": [
+      128,
+      128
+    ],
+    "total_elements": 16384,
+    "generation_latency_ms": 0.007957998604979366,
+    "memory_consumption_kb": 16.0
+  }
+}

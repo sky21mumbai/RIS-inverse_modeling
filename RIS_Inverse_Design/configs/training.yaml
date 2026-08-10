@@ -1,0 +1,29 @@
+experiment:
+  name: "ris_inverse_design_exp"
+  seed: 42
+  device: "cuda"  # Options: cuda, mps, cpu
+
+dataset:
+  num_samples: 10000
+  frequency_start: 4.0
+  frequency_end: 20.0
+  frequency_step: 0.08
+
+simulation:
+  mode: "mock"
+
+paths:
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+  checkpoints_dir: "experiments/checkpoints"
+  logs_dir: "experiments/logs"
+  results_dir: "experiments/results"
+
+inference:
+  num_candidates: 20
+  mse_threshold: 0.03
+  top_k_select: 5
+
+logging:
+  use_tensorboard: true
+  log_interval: 10

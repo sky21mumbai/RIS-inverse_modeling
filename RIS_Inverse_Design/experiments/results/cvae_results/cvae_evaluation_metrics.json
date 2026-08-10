@@ -1,0 +1,11 @@
+{
+  "reconstruction_mse": 0.2029115924835205,
+  "candidate_evaluation": {
+    "num_candidates": 100,
+    "best_forward_mse": 0.3220110535621643,
+    "mean_forward_mse": 0.45959222316741943,
+    "worst_forward_mse": 0.8537953495979309,
+    "pairwise_diversity_l2": 1.519649863243103,
+    "binary_uniqueness_ratio": 0.92
+  }
+}

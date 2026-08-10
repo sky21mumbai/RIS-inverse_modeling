@@ -1,0 +1,10 @@
+{
+  "num_targets_evaluated": 1000,
+  "pearson_correlation_conf_vs_accuracy": 0.9661116400898516,
+  "spearman_correlation_conf_vs_accuracy": 0.9999999999999998,
+  "failure_detection_auroc": 1.0,
+  "failure_rejection_precision": 0.017241379310344827,
+  "failure_rejection_recall": 1.0,
+  "expected_calibration_error_ece": 0.4048827496098628,
+  "rejection_capability_confirmed": true
+}

@@ -1,0 +1,10 @@
+{
+  "num_targets_evaluated": 100,
+  "candidates_per_target": 1000,
+  "mean_top1_mse": 0.013462693096662405,
+  "std_top1_mse": 0.011642675431585455,
+  "mean_top5_mse": 0.013550968502298932,
+  "mean_top10_mse": 0.013912020939053036,
+  "mean_cst_validation_mse": 0.016130054481363912,
+  "target_mse_threshold_met_ratio": 0.99
+}
